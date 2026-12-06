@@ -1,0 +1,9 @@
+{
+  "development": {
+    "username": "inficonnect",
+    "password": "p0RPz05c4",
+    "database": "inficonnect",
+    "host": "148.113.35.125",
+    "dialect": "postgres"
+  }
+}

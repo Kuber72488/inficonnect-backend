@@ -1,0 +1,15 @@
+export const apimessages = {
+  missing:       'Required fields are missing',
+  created:       'Record created successfully',
+  fetched:       'Record fetched successfully',
+  updated:       'Record updated successfully',
+  deleted:       'Record deleted successfully',
+  notFound:      'Record not found',
+  alreadyExists: 'Record already exists',
+  unauthorized:  'Unauthorized access',
+  forbidden:     'Access forbidden',
+  invalidToken:  'Invalid or expired token',
+  loggedIn:      'Logged in successfully',
+  loggedOut:     'Logged out successfully',
+  invalidCreds:  'Invalid email or password',
+};
